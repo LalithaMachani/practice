@@ -19,6 +19,9 @@ git push origin v1.0
 
 
 
+
+
+
 8. Display Five Recent Commits
 
 S1.Display commit history.
@@ -32,6 +35,10 @@ git log --oneline -5
 
 S4. Display commit graph
 git log --graph --oneline
+
+
+
+
 
 
 9. Git cherry-pick
@@ -63,6 +70,11 @@ To cancel
 git cherry-pick --abort
 
 
+
+
+
+
+
 10.Git show
 
 S1.Display commit history
@@ -79,6 +91,11 @@ S5.Display only filenames changed.
 git show --name-only COMMIT_ID
 
 
+
+
+
+
+
 11.Git blame
 
 S1.Display contributor summary.
@@ -92,6 +109,14 @@ git blame filename
 
 S4.Display author names from commit history.
 git log --format="%an"
+
+
+
+
+
+
+
+
 
 
 12.Git revert
